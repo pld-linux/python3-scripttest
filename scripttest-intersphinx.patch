@@ -1,8 +1,0 @@
---- scripttest-2.0.post1/docs/conf.py.orig	2025-04-09 19:01:04.000000000 +0200
-+++ scripttest-2.0.post1/docs/conf.py	2025-11-02 20:46:52.546740116 +0100
-@@ -273,4 +273,4 @@ texinfo_documents = [
- 
- 
- # Example configuration for intersphinx: refer to the Python standard library.
--intersphinx_mapping = {"http://docs.python.org/": None}
-+intersphinx_mapping = {"python": ("http://docs.python.org/", None)}
